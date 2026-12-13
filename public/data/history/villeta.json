@@ -621,8 +621,12 @@
     {
       "date": "2026-12-11",
       "level": 6.3
+    },
+    {
+      "date": "2026-12-12",
+      "level": 6.58
     }
   ],
-  "history_checked_at": "2026-12-12T08:50:07.485Z",
+  "history_checked_at": "2026-12-13T01:17:53.783Z",
   "warning": null
 }
