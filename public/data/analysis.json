@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T13:22:19.359Z",
+  "updated_at": "2026-12-19T18:33:35.983Z",
   "histories": {
     "puerto-ladario-brasil": {
       "station": "puerto-ladario-brasil",
@@ -5939,7 +5939,7 @@
         },
         {
           "date": "2026-12-19",
-          "level": 8.21
+          "level": 8.52
         }
       ],
       "history_checked_at": "2026-12-19T00:40:10.666Z",
@@ -20128,6 +20128,10 @@
         {
           "date": "2026-12-18",
           "level": 5.43
+        },
+        {
+          "date": "2026-12-19",
+          "level": 5.48
         }
       ],
       "history_checked_at": "2026-12-19T00:40:10.666Z",
