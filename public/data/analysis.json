@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:23:30.768Z",
+  "updated_at": "2026-12-24T02:44:10.516Z",
   "histories": {
     "puerto-ladario-brasil": {
       "station": "puerto-ladario-brasil",
@@ -678,7 +678,7 @@
           "level": 1.52
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "puerto-murtinho-brasil": {
@@ -1358,7 +1358,7 @@
           "level": 7.35
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "caceres-brasil": {
@@ -2034,7 +2034,7 @@
           "level": 2.64
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "isla-margarita": {
@@ -2714,7 +2714,7 @@
           "level": 7.31
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "fuerte-olimpo": {
@@ -3394,7 +3394,7 @@
           "level": 6.75
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "bahia-negra": {
@@ -4074,7 +4074,7 @@
           "level": 4.58
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "vallemi": {
@@ -4738,7 +4738,7 @@
           "level": 7.84
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "concepcion": {
@@ -5418,7 +5418,7 @@
           "level": 9.65
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "rosario": {
@@ -6086,7 +6086,7 @@
           "level": 9.06
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "puerto-antequera": {
@@ -6726,7 +6726,7 @@
           "level": 8.76
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "villeta": {
@@ -7402,7 +7402,7 @@
           "level": 8.67
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "asuncion": {
@@ -8082,7 +8082,7 @@
           "level": 8.82
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "ita-enramada": {
@@ -8758,7 +8758,7 @@
           "level": 8.99
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "humaita": {
@@ -9438,7 +9438,7 @@
           "level": 8.17
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "alberdi": {
@@ -10118,7 +10118,7 @@
           "level": 9.56
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "pilar": {
@@ -10798,7 +10798,7 @@
           "level": 8.81
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "puerto-tigre": {
@@ -11478,7 +11478,7 @@
           "level": 6.96
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "salto-del-guaira": {
@@ -12158,7 +12158,7 @@
           "level": 7.84
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "ciudad-del-este": {
@@ -12810,6 +12810,10 @@
           "level": 31.84
         },
         {
+          "date": "2026-12-20",
+          "level": 32.59
+        },
+        {
           "date": "2026-12-21",
           "level": 33.3
         },
@@ -12818,7 +12822,7 @@
           "level": 33.09
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "cerrito": {
@@ -13498,7 +13502,7 @@
           "level": 7.33
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "ita-piru": {
@@ -14178,7 +14182,7 @@
           "level": 9.85
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "paso-de-patria": {
@@ -14858,7 +14862,7 @@
           "level": 8.75
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "ayolas": {
@@ -15538,7 +15542,7 @@
           "level": 6.32
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "panchito-lopez": {
@@ -16218,7 +16222,7 @@
           "level": 7.4
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "coratei": {
@@ -16898,7 +16902,7 @@
           "level": 6.28
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "ita-cora": {
@@ -17574,7 +17578,7 @@
           "level": 9.05
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "san-cosme-y-san-damian": {
@@ -18250,7 +18254,7 @@
           "level": 9.5
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "encarnacion": {
@@ -18914,7 +18918,7 @@
           "level": 9.89
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "pozo-hondo": {
@@ -19558,7 +19562,7 @@
           "level": 3.11
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "villa-florida": {
@@ -19926,7 +19930,7 @@
           "level": 0.32
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     },
     "estacion-arirai": {
@@ -20606,7 +20610,7 @@
           "level": 5.65
         }
       ],
-      "history_checked_at": "2026-12-23T00:33:26.925Z",
+      "history_checked_at": "2026-12-24T02:44:10.516Z",
       "warning": null
     }
   }
