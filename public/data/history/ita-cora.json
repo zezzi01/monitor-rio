@@ -667,6 +667,10 @@
       "level": 9
     },
     {
+      "date": "2026-12-22",
+      "level": 9
+    },
+    {
       "date": "2026-12-23",
       "level": 9.05
     },
@@ -679,6 +683,6 @@
       "level": 9
     }
   ],
-  "history_checked_at": "2026-12-25T03:12:38.406Z",
+  "history_checked_at": "2026-12-26T03:07:22.187Z",
   "warning": null
 }
