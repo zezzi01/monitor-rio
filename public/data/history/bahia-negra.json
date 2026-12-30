@@ -691,10 +691,14 @@
       "level": 4.85
     },
     {
+      "date": "2026-12-28",
+      "level": 4.9
+    },
+    {
       "date": "2026-12-29",
       "level": 4.95
     }
   ],
-  "history_checked_at": "2026-12-29T03:46:14.747Z",
+  "history_checked_at": "2026-12-30T01:55:36.732Z",
   "warning": null
 }
